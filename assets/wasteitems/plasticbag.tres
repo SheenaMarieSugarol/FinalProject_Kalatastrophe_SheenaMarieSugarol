@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://bcmb2ayqcgb3r"]
+
+[ext_resource type="Texture2D" uid="uid://dnhr0sqfilcwh" path="res://assets/wasteitems/Pixel-Art Waste Sorting Sprite Sheet.png" id="1_mwh8d"]
+
+[resource]
+atlas = ExtResource("1_mwh8d")
+region = Rect2(324, 205, 172, 161)
