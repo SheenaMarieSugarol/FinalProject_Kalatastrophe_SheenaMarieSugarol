@@ -1,0 +1,261 @@
+[gd_scene format=3 uid="uid://bfmnlibme686c"]
+
+[ext_resource type="Script" uid="uid://diloajaso2dgu" path="res://options.gd" id="1_0kfld"]
+[ext_resource type="Texture2D" uid="uid://bucqrr6huavm2" path="res://assets/optionspanel/Pixel Art “OPTIONS” Panel.png" id="1_se8ut"]
+[ext_resource type="Texture2D" uid="uid://c4fng2y312s2k" path="res://assets/Pixel Art Park with Lake and Flowers.png" id="2_w5qgn"]
+[ext_resource type="Texture2D" uid="uid://n337yapwekwk" path="res://assets/optionspanel/slider_panel.tres" id="3_p8250"]
+[ext_resource type="Texture2D" uid="uid://cffkvjvwmnchj" path="res://assets/optionspanel/slider_button.tres" id="4_kls10"]
+[ext_resource type="Texture2D" uid="uid://dncis0b42e75h" path="res://assets/optionspanel/Pixel-Art Audio Settings Sprites.png" id="5_p8250"]
+[ext_resource type="Texture2D" uid="uid://btg372iqohja3" path="res://assets/optionspanel/Pixel Art Back Buttons.png" id="6_0kfld"]
+[ext_resource type="FontFile" uid="uid://dvp2xsftqfysa" path="res://assets/fonts/Bungee-Regular.otf" id="6_kls10"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_w5qgn"]
+load_path = "res://.godot/imported/Pixel Art Audio Settings Sprite Sheet.png-c4d522046e2f63c30dde60e0c3bc69df.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3bqpi"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(172, 40, 295, 204)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_416bb"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(481, 81, 422, 143)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i3j30"]
+texture = ExtResource("3_p8250")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kls10"]
+atlas = ExtResource("5_p8250")
+region = Rect2(957, 86, 804, 91)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gq6t0"]
+texture = SubResource("AtlasTexture_kls10")
+
+[sub_resource type="LabelSettings" id="LabelSettings_317sr"]
+font = ExtResource("6_kls10")
+font_size = 100
+font_color = Color(0.17254902, 0.4509804, 0.23921569, 1)
+shadow_color = Color(0, 0.29411766, 0, 0.105882354)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lk5j"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(157, 261, 337, 205)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm1uc"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(502, 301, 421, 142)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tm1uc"]
+texture = ExtResource("3_p8250")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp60r"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(157, 471, 282, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76tp"]
+atlas = SubResource("CompressedTexture2D_w5qgn")
+region = Rect2(450, 518, 495, 146)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jp60r"]
+texture = ExtResource("3_p8250")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3j30"]
+atlas = ExtResource("6_0kfld")
+region = Rect2(68, 217, 989, 295)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gq6t0"]
+atlas = ExtResource("6_0kfld")
+region = Rect2(1115, 217, 989, 295)
+
+[node name="Options" type="Control" unique_id=1108257421]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0kfld")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1277952578]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0000005
+offset_top = -1.0
+offset_right = 586.28345
+offset_bottom = 324.13434
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("2_w5qgn")
+
+[node name="Panel" type="TextureRect" parent="." unique_id=1144613263]
+layout_mode = 0
+offset_left = 169.0
+offset_top = 68.0
+offset_right = 1705.0
+offset_bottom = 1092.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_se8ut")
+
+[node name="Music" type="TextureRect" parent="Panel" unique_id=1950286466]
+z_index = 5
+layout_mode = 0
+offset_left = 210.0
+offset_top = 338.0
+offset_right = 505.0
+offset_bottom = 542.0
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_3bqpi")
+
+[node name="Text" type="TextureRect" parent="Panel/Music" unique_id=1417236638]
+z_index = 5
+layout_mode = 0
+offset_left = 406.6667
+offset_top = 16.666683
+offset_right = 828.6667
+offset_bottom = 159.66669
+texture = SubResource("AtlasTexture_416bb")
+
+[node name="Icon" type="TextureRect" parent="Panel/Music" unique_id=979472707]
+layout_mode = 0
+offset_left = 866.66656
+offset_top = 16.666666
+offset_right = 1691.6665
+offset_bottom = 179.66667
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_p8250")
+
+[node name="HSlider" type="HSlider" parent="Panel/Music" unique_id=421955834]
+custom_minimum_size = Vector2(300, 36)
+layout_mode = 0
+offset_left = 899.99994
+offset_top = 29.999939
+offset_right = 1812.8204
+offset_bottom = 189.99994
+scale = Vector2(0.65, 0.65)
+theme_override_icons/grabber = ExtResource("4_kls10")
+theme_override_icons/grabber_highlight = ExtResource("4_kls10")
+theme_override_styles/slider = SubResource("StyleBoxTexture_i3j30")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_gq6t0")
+value = 70.0
+
+[node name="Label" type="Label" parent="Panel/Music" unique_id=506379076]
+layout_mode = 0
+offset_left = 1553.3331
+offset_top = 16.666664
+offset_right = 1739.9996
+offset_bottom = 159.66666
+text = "0%"
+label_settings = SubResource("LabelSettings_317sr")
+
+[node name="Sound" type="TextureRect" parent="Panel" unique_id=284856557]
+z_index = 5
+layout_mode = 0
+offset_left = 204.0
+offset_top = 488.0
+offset_right = 541.0
+offset_bottom = 693.0
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_7lk5j")
+
+[node name="Text" type="TextureRect" parent="Panel/Sound" unique_id=1025645991]
+z_index = 5
+layout_mode = 0
+offset_left = 416.6665
+offset_top = 26.66658
+offset_right = 837.6665
+offset_bottom = 168.66658
+texture = SubResource("AtlasTexture_tm1uc")
+
+[node name="Icon" type="TextureRect" parent="Panel/Sound" unique_id=1118818693]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 23.333332
+offset_right = 1705.0
+offset_bottom = 186.33333
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_p8250")
+
+[node name="HSlider" type="HSlider" parent="Panel/Sound" unique_id=1515663369]
+layout_mode = 0
+offset_left = 913.333
+offset_top = 33.333405
+offset_right = 1826.154
+offset_bottom = 203.58951
+scale = Vector2(0.65, 0.65)
+theme_override_icons/grabber = ExtResource("4_kls10")
+theme_override_icons/grabber_highlight = ExtResource("4_kls10")
+theme_override_styles/slider = SubResource("StyleBoxTexture_tm1uc")
+value = 80.0
+
+[node name="Label" type="Label" parent="Panel/Sound" unique_id=358073482]
+layout_mode = 0
+offset_left = 1563.3331
+offset_top = 19.999998
+offset_right = 1739.9996
+offset_bottom = 163.0
+text = "0%"
+label_settings = SubResource("LabelSettings_317sr")
+
+[node name="Ambient" type="TextureRect" parent="Panel" unique_id=1728687459]
+z_index = 5
+layout_mode = 0
+offset_left = 204.0
+offset_top = 644.0
+offset_right = 486.0
+offset_bottom = 864.0
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_jp60r")
+
+[node name="Text" type="TextureRect" parent="Panel/Ambient" unique_id=22761597]
+z_index = 5
+layout_mode = 0
+offset_left = 389.99963
+offset_top = 23.333328
+offset_right = 884.99963
+offset_bottom = 169.33333
+texture = SubResource("AtlasTexture_i76tp")
+
+[node name="Icon" type="TextureRect" parent="Panel/Ambient" unique_id=25090859]
+layout_mode = 0
+offset_left = 923.3333
+offset_top = 26.666666
+offset_right = 1748.3333
+offset_bottom = 189.66667
+scale = Vector2(0.75, 0.8)
+texture = ExtResource("3_p8250")
+
+[node name="HSlider" type="HSlider" parent="Panel/Ambient" unique_id=1372548059]
+layout_mode = 0
+offset_left = 956.66675
+offset_top = 40.0
+offset_right = 1802.8206
+offset_bottom = 200.0
+scale = Vector2(0.65, 0.65)
+theme_override_icons/grabber = ExtResource("4_kls10")
+theme_override_icons/grabber_highlight = ExtResource("4_kls10")
+theme_override_styles/slider = SubResource("StyleBoxTexture_jp60r")
+value = 60.0
+
+[node name="Label" type="Label" parent="Panel/Ambient" unique_id=1246040645]
+layout_mode = 0
+offset_left = 1563.3331
+offset_top = 29.999998
+offset_right = 1746.6664
+offset_bottom = 173.0
+text = "0%"
+label_settings = SubResource("LabelSettings_317sr")
+
+[node name="Back" type="TextureButton" parent="." unique_id=1044731088]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 480.0
+offset_right = 1420.0
+offset_bottom = 775.0
+scale = Vector2(0.25, 0.25)
+texture_normal = SubResource("AtlasTexture_i3j30")
+texture_pressed = SubResource("AtlasTexture_gq6t0")
+texture_hover = SubResource("AtlasTexture_gq6t0")
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

@@ -1,0 +1,300 @@
+[gd_scene format=3 uid="uid://f8n21v8cm6jt"]
+
+[ext_resource type="Script" uid="uid://boc0npmnbr87v" path="res://main_level.gd" id="1_78pok"]
+[ext_resource type="Texture2D" uid="uid://c4fng2y312s2k" path="res://assets/Pixel Art Park with Lake and Flowers.png" id="2_lvfll"]
+[ext_resource type="Texture2D" uid="uid://6d67kmdout8n" path="res://assets/mainlevel/Pixel Recycling Bins Collection.png" id="3_jcnlr"]
+[ext_resource type="Script" uid="uid://dfkws8u3g4koo" path="res://red.gd" id="4_5kfcu"]
+[ext_resource type="Script" uid="uid://bwgfofe0638qv" path="res://green.gd" id="5_i558w"]
+[ext_resource type="Script" uid="uid://c37rnx3ykirq4" path="res://blue.gd" id="6_cuxq2"]
+[ext_resource type="Script" uid="uid://04nfluufilbv" path="res://black.gd" id="7_wvr33"]
+[ext_resource type="Script" uid="uid://bkc0vlikr67n8" path="res://yellow.gd" id="8_sgm4o"]
+[ext_resource type="Texture2D" uid="uid://bi4rebfcswhdx" path="res://assets/mainlevel/Pixel Art Conveyor Belt with Rollers.png" id="9_6r3eb"]
+[ext_resource type="Texture2D" uid="uid://b82gvqn173uuc" path="res://assets/mainlevel/Pixel Art TIME Timer Banner.png" id="10_2pufk"]
+[ext_resource type="FontFile" uid="uid://dvp2xsftqfysa" path="res://assets/fonts/Bungee-Regular.otf" id="11_btc8u"]
+[ext_resource type="Texture2D" uid="uid://bxkheh82y6r5k" path="res://assets/mainlevel/Kalastrophe Waste Sorting Banner.png" id="12_ikghu"]
+[ext_resource type="Texture2D" uid="uid://cy5msi6gtenpy" path="res://assets/mainlevel/Retro Pixel Score Sign with Star.png" id="13_i6smf"]
+[ext_resource type="Texture2D" uid="uid://dt208g88hdk4f" path="res://assets/mainlevel/Pixel Art Target Badge.png" id="14_d4rhq"]
+[ext_resource type="Texture2D" uid="uid://xlq4b1qiuxbr" path="res://assets/mainlevel/Abstract Vibrant Brushstrokes.png" id="15_ldfcd"]
+[ext_resource type="PackedScene" uid="uid://d4hqf8g500oxh" path="res://pause_menu.tscn" id="16_41lt0"]
+[ext_resource type="AudioStream" uid="uid://ds6aip4eh8lae" path="res://assets/audio/dragon-studio-correct-472358.mp3" id="17_lvfll"]
+[ext_resource type="AudioStream" uid="uid://cyssnxorfaruf" path="res://assets/audio/lesiakower-error-mistake-sound-effect-incorrect-answer-437420.mp3" id="18_5kfcu"]
+[ext_resource type="Texture2D" uid="uid://drbydamvppxm" path="res://assets/Retro Pixel Level Plaques.png" id="18_jcnlr"]
+[ext_resource type="AudioStream" uid="uid://b867fdv2mnaa4" path="res://assets/audio/freesound_community-birds-chirping-75156.mp3" id="20_i558w"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_317sr"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3bqpi"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_416bb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7lk5j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tm1uc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3bqpi"]
+font = ExtResource("11_btc8u")
+font_size = 280
+outline_size = 80
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_416bb"]
+font = ExtResource("11_btc8u")
+font_size = 280
+outline_size = 80
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_i558w"]
+font = ExtResource("11_btc8u")
+font_size = 160
+font_color = Color(0.26666668, 0.7254902, 0.003921569, 1)
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7lk5j"]
+font = ExtResource("11_btc8u")
+font_size = 280
+outline_size = 80
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_416bb"]
+atlas = ExtResource("15_ldfcd")
+region = Rect2(224, 196, 610, 586)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pb3s"]
+atlas = ExtResource("15_ldfcd")
+region = Rect2(929, 197, 609, 587)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_317sr"]
+atlas = ExtResource("18_jcnlr")
+region = Rect2(1110, 10, 977, 351)
+
+[node name="Level2" type="Control" unique_id=1284427408]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_78pok")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1194917677]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 1156.0
+offset_bottom = 656.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_lvfll")
+
+[node name="Bins" type="TextureRect" parent="." unique_id=598501191]
+layout_mode = 0
+offset_left = 235.00002
+offset_top = 321.00003
+offset_right = 2009.0
+offset_bottom = 1208.0
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_jcnlr")
+
+[node name="BinDetection" type="Control" parent="Bins" unique_id=20938191]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Red" type="Button" parent="Bins/BinDetection" unique_id=737214798 groups=["red_bin"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 34.99994
+offset_top = 184.99988
+offset_right = 372.49988
+offset_bottom = 692.4999
+theme_override_styles/normal = SubResource("StyleBoxFlat_317sr")
+script = ExtResource("4_5kfcu")
+
+[node name="Green" type="Button" parent="Bins/BinDetection" unique_id=420462027 groups=["green_bin"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 382.49994
+offset_top = 184.99988
+offset_right = 712.49994
+offset_bottom = 692.4999
+theme_override_styles/normal = SubResource("StyleBoxFlat_3bqpi")
+script = ExtResource("5_i558w")
+
+[node name="Blue" type="Button" parent="Bins/BinDetection" unique_id=538492229 groups=["blue_bin"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 722.4999
+offset_top = 184.99991
+offset_right = 1052.4999
+offset_bottom = 697.4999
+theme_override_styles/normal = SubResource("StyleBoxFlat_416bb")
+script = ExtResource("6_cuxq2")
+
+[node name="Black" type="Button" parent="Bins/BinDetection" unique_id=295473964 groups=["black_bin"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 1062.4999
+offset_top = 184.99991
+offset_right = 1389.9998
+offset_bottom = 697.4999
+theme_override_styles/normal = SubResource("StyleBoxFlat_7lk5j")
+script = ExtResource("7_wvr33")
+
+[node name="Yellow" type="Button" parent="Bins/BinDetection" unique_id=662440564 groups=["yellow_bin"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 1400.0
+offset_top = 184.99991
+offset_right = 1737.5
+offset_bottom = 697.4999
+theme_override_styles/normal = SubResource("StyleBoxFlat_tm1uc")
+script = ExtResource("8_sgm4o")
+
+[node name="TrashDisplay" type="Marker2D" parent="." unique_id=1932787945]
+position = Vector2(580, 240)
+
+[node name="WasteContainer" type="Node2D" parent="." unique_id=1297426494]
+z_index = 5
+position = Vector2(580, 240)
+
+[node name="WastePanel" type="TextureRect" parent="." unique_id=676500074]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 124.0
+offset_right = 2359.5
+offset_bottom = 848.0
+scale = Vector2(0.4, 0.3)
+texture = ExtResource("9_6r3eb")
+
+[node name="GameTimer" type="TextureRect" parent="." unique_id=1983241573]
+layout_mode = 0
+offset_left = 11.000002
+offset_top = 6.0000005
+offset_right = 1785.0
+offset_bottom = 893.0
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("10_2pufk")
+
+[node name="Timer" type="Timer" parent="GameTimer" unique_id=1391092557]
+
+[node name="Label" type="Label" parent="GameTimer" unique_id=1674362433]
+layout_mode = 0
+offset_left = 941.6675
+offset_top = 375.0
+offset_right = 1428.6675
+offset_bottom = 719.0
+text = "30"
+label_settings = SubResource("LabelSettings_3bqpi")
+
+[node name="Banner" type="TextureRect" parent="." unique_id=833253335]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 5.0000005
+offset_right = 3900.9995
+offset_bottom = 864.99994
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("12_ikghu")
+
+[node name="Score" type="TextureRect" parent="." unique_id=1626758736]
+layout_mode = 0
+offset_left = 927.00006
+offset_top = 81.00001
+offset_right = 3100.999
+offset_bottom = 968.0
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("13_i6smf")
+
+[node name="Label" type="Label" parent="Score" unique_id=733072435]
+layout_mode = 0
+offset_left = 1209.9993
+offset_top = 409.99988
+offset_right = 1459.9993
+offset_bottom = 690.9999
+text = "0"
+label_settings = SubResource("LabelSettings_416bb")
+
+[node name="ScoreEffect" type="Label" parent="Score" unique_id=1220135157]
+visible = false
+z_index = 10
+layout_mode = 0
+offset_left = 1389.9993
+offset_top = 459.99988
+offset_right = 1560.9993
+offset_bottom = 620.9999
+theme_override_colors/font_color = Color(1, 0, 0.105882354, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 32
+text = "+5"
+label_settings = SubResource("LabelSettings_i558w")
+
+[node name="TargetScore" type="TextureRect" parent="." unique_id=171877639]
+layout_mode = 0
+offset_left = 10.999999
+offset_top = 91.000015
+offset_right = 1918.333
+offset_bottom = 978.0
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("14_d4rhq")
+
+[node name="Label" type="Label" parent="TargetScore" unique_id=737820747]
+layout_mode = 0
+offset_left = 1016.6667
+offset_top = 408.3332
+offset_right = 1376.6667
+offset_bottom = 689.3332
+text = "60"
+label_settings = SubResource("LabelSettings_7lk5j")
+
+[node name="Pause" type="TextureButton" parent="." unique_id=2005173641]
+layout_mode = 0
+offset_left = 1090.0
+offset_top = 13.0
+offset_right = 1700.0
+offset_bottom = 599.0
+scale = Vector2(0.076, 0.076)
+texture_normal = SubResource("AtlasTexture_416bb")
+texture_pressed = SubResource("AtlasTexture_6pb3s")
+texture_hover = SubResource("AtlasTexture_6pb3s")
+stretch_mode = 0
+
+[node name="PauseMenu" parent="." unique_id=2091993816 instance=ExtResource("16_41lt0")]
+process_mode = 2
+visible = false
+z_index = 100
+layout_mode = 1
+
+[node name="CorrectSound" type="AudioStreamPlayer2D" parent="." unique_id=1613803940]
+stream = ExtResource("17_lvfll")
+volume_db = 8.0
+
+[node name="IncorrectSound" type="AudioStreamPlayer2D" parent="." unique_id=1118087984]
+stream = ExtResource("18_5kfcu")
+volume_db = 24.0
+max_polyphony = 4
+
+[node name="Level" type="TextureRect" parent="." unique_id=1733845274]
+layout_mode = 0
+offset_left = 900.00006
+offset_top = 17.0
+offset_right = 1877.0
+offset_bottom = 368.0
+scale = Vector2(0.15, 0.15)
+texture = SubResource("AtlasTexture_317sr")
+
+[node name="AmbientSound" type="AudioStreamPlayer2D" parent="." unique_id=413349529]
+stream = ExtResource("20_i558w")
+volume_db = 18.0
+autoplay = true
+bus = &"Ambient"
+
+[connection signal="pressed" from="Pause" to="." method="_on_pause_pressed"]

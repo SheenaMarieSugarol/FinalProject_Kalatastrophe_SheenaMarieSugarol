@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cn6lijvhi2g55"]
+
+[ext_resource type="Script" uid="uid://dlojq6cmm18gj" path="res://button_sound.gd" id="1_gd3mp"]
+[ext_resource type="AudioStream" uid="uid://s02bduhmq0pd" path="res://assets/audio/andressamd-pop-click-576326.mp3" id="2_eqgim"]
+
+[node name="ButtonSound" type="Node2D" unique_id=52811202]
+process_mode = 3
+script = ExtResource("1_gd3mp")
+
+[node name="Click" type="AudioStreamPlayer2D" parent="." unique_id=11081722]
+stream = ExtResource("2_eqgim")
+volume_db = 24.0
+bus = &"Sound"

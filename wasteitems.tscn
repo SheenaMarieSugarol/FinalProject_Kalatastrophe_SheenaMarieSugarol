@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bq8ppmtoq0bv7"]
+
+[ext_resource type="Script" uid="uid://dpgtruycsgygx" path="res://wasteitems.gd" id="1_ysxj3"]
+[ext_resource type="Texture2D" uid="uid://dnhr0sqfilcwh" path="res://assets/wasteitems/Pixel-Art Waste Sorting Sprite Sheet.png" id="2_vp2ca"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usse5"]
+atlas = ExtResource("2_vp2ca")
+region = Rect2(508, 208, 161, 157)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6v2mu"]
+size = Vector2(64, 65.5)
+
+[node name="wasteitems" type="Area2D" unique_id=494612776]
+texture_filter = 1
+script = ExtResource("1_ysxj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=813615488]
+position = Vector2(0, 20)
+scale = Vector2(0.38, 0.38)
+texture = SubResource("AtlasTexture_usse5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633673620]
+position = Vector2(0, 20.75)
+shape = SubResource("RectangleShape2D_6v2mu")

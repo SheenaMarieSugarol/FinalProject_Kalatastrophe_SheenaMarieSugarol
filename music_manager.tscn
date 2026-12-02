@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dpoyb6js51scr"]
+
+[ext_resource type="AudioStream" uid="uid://cfdhsq8omu0no" path="res://assets/audio/hitslab-bossa-nova-jazz-637865.mp3" id="1_u0xcj"]
+
+[node name="MusicManager" type="Node2D" unique_id=39881949]
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1415572918]
+stream = ExtResource("1_u0xcj")
+autoplay = true
+bus = &"Music"

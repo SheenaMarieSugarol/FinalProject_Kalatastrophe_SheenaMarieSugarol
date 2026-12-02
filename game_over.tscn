@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://bhlwtji5onvor"]
+
+[ext_resource type="Script" uid="uid://csmkkroep2urn" path="res://game_over.gd" id="1_ftari"]
+[ext_resource type="Texture2D" uid="uid://d1rs7n036ipdn" path="res://assets/gameover/Pixel Game Over Signboard.png" id="1_y26ei"]
+[ext_resource type="Texture2D" uid="uid://c4fng2y312s2k" path="res://assets/Pixel Art Park with Lake and Flowers.png" id="2_28vn7"]
+[ext_resource type="Texture2D" uid="uid://76vfyvlb4qsv" path="res://assets/gameover/Pixel Art Time’s Up Scoreboard.png" id="2_yxx3c"]
+[ext_resource type="FontFile" uid="uid://dvp2xsftqfysa" path="res://assets/fonts/Bungee-Regular.otf" id="3_8u835"]
+[ext_resource type="Texture2D" uid="uid://bv6vcnjrhq62y" path="res://assets/gameover/Pixel Art Game Button Set.png" id="3_ccer4"]
+[ext_resource type="AudioStream" uid="uid://bvsd5v31gfyv1" path="res://assets/audio/freesound_community-negative_beeps-6008.mp3" id="7_k2vha"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3bqpi"]
+atlas = ExtResource("2_yxx3c")
+region = Rect2(116, 117, 555, 540)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_416bb"]
+atlas = ExtResource("2_yxx3c")
+region = Rect2(1068, 11, 911, 270)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lk5j"]
+atlas = ExtResource("2_yxx3c")
+region = Rect2(1054, 308, 939, 395)
+
+[sub_resource type="LabelSettings" id="LabelSettings_317sr"]
+font = ExtResource("3_8u835")
+font_size = 175
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp60r"]
+atlas = ExtResource("3_ccer4")
+region = Rect2(64, 165, 791, 269)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76tp"]
+atlas = ExtResource("3_ccer4")
+region = Rect2(895, 165, 808, 269)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3j30"]
+atlas = ExtResource("3_ccer4")
+region = Rect2(55, 520, 804, 252)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gq6t0"]
+atlas = ExtResource("3_ccer4")
+region = Rect2(900, 520, 814, 252)
+
+[node name="GameOver" type="Control" unique_id=842667439]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ftari")
+
+[node name="ColorRect" type="TextureRect" parent="." unique_id=2059577412]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.000015
+offset_top = -3.0000153
+offset_right = 507.0
+offset_bottom = 289.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_28vn7")
+
+[node name="GameOverPanel" type="TextureRect" parent="." unique_id=518851522]
+layout_mode = 0
+offset_left = 154.0
+offset_top = 9.0
+offset_right = 1852.0
+offset_bottom = 1285.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_y26ei")
+
+[node name="Trash" type="TextureRect" parent="GameOverPanel" unique_id=1642449271]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 502.0
+offset_right = 777.0
+offset_bottom = 1042.0
+scale = Vector2(0.8, 0.8)
+texture = SubResource("AtlasTexture_3bqpi")
+
+[node name="TimesUp" type="TextureRect" parent="GameOverPanel" unique_id=1680595712]
+layout_mode = 0
+offset_left = 686.0006
+offset_top = 508.0
+offset_right = 1597.0006
+offset_bottom = 818.0
+scale = Vector2(0.7, 0.5)
+texture = SubResource("AtlasTexture_416bb")
+
+[node name="YourScore" type="TextureRect" parent="GameOverPanel" unique_id=1983544436]
+layout_mode = 0
+offset_left = 698.0001
+offset_top = 675.99976
+offset_right = 1737.0001
+offset_bottom = 1202.6665
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_7lk5j")
+
+[node name="Label" type="Label" parent="GameOverPanel/YourScore" unique_id=1028469840]
+layout_mode = 0
+offset_left = 459.99963
+offset_top = 230.00024
+offset_right = 586.99963
+offset_bottom = 406.00024
+text = "0"
+label_settings = SubResource("LabelSettings_317sr")
+
+[node name="Retry" type="TextureButton" parent="GameOverPanel" unique_id=915003294]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 1026.0
+offset_right = 1223.0
+offset_bottom = 1295.0
+scale = Vector2(0.5, 0.5)
+texture_normal = SubResource("AtlasTexture_jp60r")
+texture_pressed = SubResource("AtlasTexture_i76tp")
+texture_hover = SubResource("AtlasTexture_i76tp")
+
+[node name="MainMenu" type="TextureButton" parent="GameOverPanel" unique_id=1007096018]
+layout_mode = 0
+offset_left = 862.0
+offset_top = 1030.0
+offset_right = 1666.0
+offset_bottom = 1282.0
+scale = Vector2(0.5, 0.5)
+texture_normal = SubResource("AtlasTexture_i3j30")
+texture_pressed = SubResource("AtlasTexture_gq6t0")
+texture_hover = SubResource("AtlasTexture_gq6t0")
+
+[node name="GameOverSound" type="AudioStreamPlayer2D" parent="." unique_id=1497236780]
+stream = ExtResource("7_k2vha")
+volume_db = 9.0
+autoplay = true
+
+[connection signal="pressed" from="GameOverPanel/Retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="GameOverPanel/MainMenu" to="." method="_on_main_menu_pressed"]

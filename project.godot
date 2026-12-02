@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="KalatastropheGame"
+run/main_scene="uid://c3ct8yofc5jvj"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[audio]
+
+buses/default_bus_layout="uid://cpvlkr7nfnb1e"
+driver/output_latency=10
+
+[autoload]
+
+GameData="*uid://bcpow8ixq61cb"
+MusicManager="*uid://dpoyb6js51scr"
+ButtonSound="*uid://cn6lijvhi2g55"
+ResultData="*uid://cgq3dr7dxa00h"
+
+[display]
+
+window/size/mode=3
+window/stretch/mode="canvas_items"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

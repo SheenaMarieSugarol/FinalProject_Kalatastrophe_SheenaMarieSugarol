@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://b6p2sxo035ad0"]
+
+[ext_resource type="Script" uid="uid://cnfn0t66rlm1w" path="res://level_complete.gd" id="1_xvwna"]
+[ext_resource type="Texture2D" uid="uid://voc28edsnh4x" path="res://assets/levelcomplete/Pixel Art Game Menu Buttons.png" id="2_60mio"]
+[ext_resource type="Texture2D" uid="uid://c4fng2y312s2k" path="res://assets/Pixel Art Park with Lake and Flowers.png" id="2_63p37"]
+[ext_resource type="Texture2D" uid="uid://cpyp727dk8pk4" path="res://assets/levelcomplete/Pixel Art Level Complete Panel.png" id="2_xvwna"]
+[ext_resource type="Texture2D" uid="uid://cb1y5ljlb6ij8" path="res://assets/levelcomplete/Pixel Art Score and Target Badges.png" id="3_8xmsg"]
+[ext_resource type="FontFile" uid="uid://dvp2xsftqfysa" path="res://assets/fonts/Bungee-Regular.otf" id="3_qjgpd"]
+[ext_resource type="AudioStream" uid="uid://mh4gfxwyfrwl" path="res://assets/audio/u_shmomr78jv-level_cleared-588231.mp3" id="7_2lq25"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_317sr"]
+atlas = ExtResource("3_8xmsg")
+region = Rect2(42, 568, 1452, 372)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3bqpi"]
+font = ExtResource("3_qjgpd")
+font_size = 135
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjgpd"]
+atlas = ExtResource("3_8xmsg")
+region = Rect2(52, 119, 1432, 422)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xvwna"]
+font = ExtResource("3_qjgpd")
+font_size = 135
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3bqpi"]
+atlas = ExtResource("2_60mio")
+region = Rect2(17, 160, 530, 215)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_416bb"]
+atlas = ExtResource("2_60mio")
+region = Rect2(555, 160, 530, 215)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lk5j"]
+atlas = ExtResource("2_60mio")
+region = Rect2(1093, 161, 531, 213)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm1uc"]
+atlas = ExtResource("2_60mio")
+region = Rect2(1629, 161, 528, 213)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp60r"]
+atlas = ExtResource("2_60mio")
+region = Rect2(449, 443, 628, 231)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76tp"]
+atlas = ExtResource("2_60mio")
+region = Rect2(1101, 443, 621, 231)
+
+[node name="LevelComplete" type="Control" unique_id=1212535771]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xvwna")
+
+[node name="ColorRect" type="TextureRect" parent="." unique_id=1617996673]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = -8.000004
+offset_right = 514.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_63p37")
+
+[node name="levelcompletepanel" type="TextureRect" parent="." unique_id=1947988593]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 27.0
+offset_right = 1936.0
+offset_bottom = 1149.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_xvwna")
+
+[node name="TargetScore" type="TextureRect" parent="levelcompletepanel" unique_id=711878538]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 436.0
+offset_right = 2008.0
+offset_bottom = 808.0
+scale = Vector2(0.5, 0.4)
+texture = SubResource("AtlasTexture_317sr")
+
+[node name="Label" type="Label" parent="levelcompletepanel/TargetScore" unique_id=2086024353]
+layout_mode = 0
+offset_left = 976.0
+offset_top = 110.0
+offset_right = 1074.0
+offset_bottom = 246.0
+text = "0"
+label_settings = SubResource("LabelSettings_3bqpi")
+
+[node name="Score" type="TextureRect" parent="levelcompletepanel" unique_id=1704374952]
+layout_mode = 0
+offset_left = 562.0
+offset_top = 594.0
+offset_right = 1994.0
+offset_bottom = 1016.0
+scale = Vector2(0.5, 0.4)
+texture = SubResource("AtlasTexture_qjgpd")
+
+[node name="ScoreLabel" type="Label" parent="levelcompletepanel/Score" unique_id=72049324]
+layout_mode = 0
+offset_left = 960.0
+offset_top = 185.0
+offset_right = 1065.0
+offset_bottom = 331.0
+text = "0"
+label_settings = SubResource("LabelSettings_xvwna")
+
+[node name="LevelSelection" type="TextureButton" parent="levelcompletepanel" unique_id=132827876]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 782.0
+offset_right = 834.0
+offset_bottom = 997.0
+scale = Vector2(0.7, 0.5)
+texture_normal = SubResource("AtlasTexture_3bqpi")
+texture_pressed = SubResource("AtlasTexture_416bb")
+texture_hover = SubResource("AtlasTexture_416bb")
+
+[node name="Restart" type="TextureButton" parent="levelcompletepanel" unique_id=1836551888]
+layout_mode = 0
+offset_left = 730.0
+offset_top = 784.0
+offset_right = 1261.0
+offset_bottom = 997.0
+scale = Vector2(0.7, 0.5)
+texture_normal = SubResource("AtlasTexture_7lk5j")
+texture_pressed = SubResource("AtlasTexture_tm1uc")
+texture_hover = SubResource("AtlasTexture_tm1uc")
+
+[node name="NextLevel" type="TextureButton" parent="levelcompletepanel" unique_id=204266907]
+layout_mode = 0
+offset_left = 1154.0
+offset_top = 778.0
+offset_right = 1782.0
+offset_bottom = 1009.0
+scale = Vector2(0.6, 0.48)
+texture_normal = SubResource("AtlasTexture_jp60r")
+texture_pressed = SubResource("AtlasTexture_i76tp")
+texture_hover = SubResource("AtlasTexture_i76tp")
+
+[node name="LevelCompleteSound" type="AudioStreamPlayer2D" parent="." unique_id=288778726]
+stream = ExtResource("7_2lq25")
+volume_db = 8.0
+autoplay = true
+
+[connection signal="pressed" from="levelcompletepanel/LevelSelection" to="." method="_on_level_selection_pressed"]
+[connection signal="pressed" from="levelcompletepanel/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="levelcompletepanel/NextLevel" to="." method="_on_next_level_pressed"]

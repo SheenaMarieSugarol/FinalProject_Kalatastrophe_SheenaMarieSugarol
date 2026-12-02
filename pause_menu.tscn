@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://d4hqf8g500oxh"]
+
+[ext_resource type="Script" uid="uid://dotlr2ai8kv81" path="res://pause_menu.gd" id="1_05uyy"]
+[ext_resource type="Texture2D" uid="uid://cd01saddnp65b" path="res://assets/pausepanel/Pixel-Art Paused Wooden Sign.png" id="1_nwcfo"]
+[ext_resource type="Texture2D" uid="uid://c1msrfafn2i52" path="res://assets/pausepanel/Pixel Art Pause Menu Buttons.png" id="2_05uyy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_317sr"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(49, 160, 697, 172)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3bqpi"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(791, 160, 696, 172)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_416bb"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(48, 369, 698, 162)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lk5j"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(791, 369, 697, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm1uc"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(42, 759, 704, 172)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp60r"]
+atlas = ExtResource("2_05uyy")
+region = Rect2(791, 759, 703, 173)
+
+[node name="PauseMenu" type="Control" unique_id=2091993816]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_05uyy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1196658781]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.57254905, 0.57254905, 0.57254905, 0.49803922)
+
+[node name="PausePanel" type="TextureRect" parent="." unique_id=809742775]
+layout_mode = 0
+offset_left = 189.0
+offset_top = -12.0
+offset_right = 1767.0
+offset_bottom = 1314.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_nwcfo")
+
+[node name="Resume" type="TextureButton" parent="PausePanel" unique_id=1484141646]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 502.0
+offset_right = 1131.0
+offset_bottom = 674.0
+texture_normal = SubResource("AtlasTexture_317sr")
+texture_pressed = SubResource("AtlasTexture_3bqpi")
+texture_hover = SubResource("AtlasTexture_3bqpi")
+
+[node name="Restart" type="TextureButton" parent="PausePanel" unique_id=40165289]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 694.0
+offset_right = 1132.0
+offset_bottom = 856.0
+texture_normal = SubResource("AtlasTexture_416bb")
+texture_pressed = SubResource("AtlasTexture_7lk5j")
+texture_hover = SubResource("AtlasTexture_7lk5j")
+
+[node name="Exit" type="TextureButton" parent="PausePanel" unique_id=1385596809]
+layout_mode = 0
+offset_left = 428.0
+offset_top = 880.0
+offset_right = 1132.0
+offset_bottom = 1052.0
+texture_normal = SubResource("AtlasTexture_tm1uc")
+texture_pressed = SubResource("AtlasTexture_jp60r")
+texture_hover = SubResource("AtlasTexture_jp60r")
+
+[connection signal="pressed" from="PausePanel/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="PausePanel/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="PausePanel/Exit" to="." method="_on_exit_pressed"]

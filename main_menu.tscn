@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://c3ct8yofc5jvj"]
+
+[ext_resource type="Texture2D" uid="uid://c4fng2y312s2k" path="res://assets/Pixel Art Park with Lake and Flowers.png" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://brtwtksanyoes" path="res://main_menu.gd" id="1_glbon"]
+[ext_resource type="Texture2D" uid="uid://1v5i274pe0ke" path="res://assets/mainmenupanel/Pixel Art Kalatastrophe Menu Panel.png" id="2_jix8l"]
+[ext_resource type="Texture2D" uid="uid://tkgy8wcoerj5" path="res://assets/mainmenupanel/Retro Pixel UI Button Set.png" id="3_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://co885rwelsgku" path="res://assets/mainmenupanel/Pixel Art UI Button Sprite Sheet.png" id="4_jix8l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glbon"]
+atlas = ExtResource("3_fu7sn")
+region = Rect2(42, 101, 691, 203)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dy7ct"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(787, 94, 696, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3bqpi"]
+atlas = ExtResource("3_fu7sn")
+region = Rect2(42, 342, 691, 200)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nlkkf"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(787, 330, 698, 193)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lk5j"]
+atlas = ExtResource("3_fu7sn")
+region = Rect2(42, 572, 691, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm1uc"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(787, 553, 698, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp60r"]
+atlas = ExtResource("3_fu7sn")
+region = Rect2(42, 792, 691, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76tp"]
+atlas = ExtResource("4_jix8l")
+region = Rect2(787, 763, 698, 196)
+
+[node name="MainMenu" type="Control" unique_id=1901000536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_glbon")
+
+[node name="Background" type="TextureRect" parent="." unique_id=66160707]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1155.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("1_06t4h")
+
+[node name="MenuPanel" type="TextureRect" parent="." unique_id=867014954]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2404514
+anchor_top = 0.043209877
+anchor_right = 0.8689236
+anchor_bottom = 1.0401235
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 580.0
+offset_bottom = 600.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("2_jix8l")
+metadata/_edit_use_anchors_ = true
+
+[node name="Play" type="TextureButton" parent="MenuPanel" unique_id=2030399335]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 406.0
+offset_right = 1009.0
+offset_bottom = 609.0
+scale = Vector2(1, 0.8)
+texture_normal = SubResource("AtlasTexture_glbon")
+texture_pressed = SubResource("AtlasTexture_dy7ct")
+texture_hover = SubResource("AtlasTexture_dy7ct")
+
+[node name="Instructions" type="TextureButton" parent="MenuPanel" unique_id=398635540]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 592.0
+offset_right = 1007.0
+offset_bottom = 792.0
+scale = Vector2(1, 0.8)
+texture_normal = SubResource("AtlasTexture_3bqpi")
+texture_pressed = SubResource("AtlasTexture_nlkkf")
+texture_hover = SubResource("AtlasTexture_nlkkf")
+
+[node name="Options" type="TextureButton" parent="MenuPanel" unique_id=1090069381]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 780.0
+offset_right = 1007.0
+offset_bottom = 969.0
+scale = Vector2(1, 0.8)
+texture_normal = SubResource("AtlasTexture_7lk5j")
+texture_pressed = SubResource("AtlasTexture_tm1uc")
+texture_hover = SubResource("AtlasTexture_tm1uc")
+
+[node name="LevelSelection" type="TextureButton" parent="MenuPanel" unique_id=1599027539]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 954.0
+offset_right = 1007.0
+offset_bottom = 1156.0
+scale = Vector2(1, 0.8)
+texture_normal = SubResource("AtlasTexture_jp60r")
+texture_pressed = SubResource("AtlasTexture_i76tp")
+texture_hover = SubResource("AtlasTexture_i76tp")
+
+[connection signal="pressed" from="MenuPanel/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="MenuPanel/Instructions" to="." method="_on_instructions_pressed"]
+[connection signal="pressed" from="MenuPanel/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="MenuPanel/LevelSelection" to="." method="_on_level_selection_pressed"]
