@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://n337yapwekwk"]
+
+[ext_resource type="Texture2D" uid="uid://dncis0b42e75h" path="res://assets/optionspanel/Pixel-Art Audio Settings Sprites.png" id="1_34gau"]
+
+[resource]
+atlas = ExtResource("1_34gau")
+region = Rect2(68, 52, 825, 163)
